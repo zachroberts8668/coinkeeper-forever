@@ -7,13 +7,13 @@ A World of Warcraft addon that tracks your gold per login session: where it came
 ## Install
 Install from CurseForge, or download the zip from
 [Releases](https://github.com/zachroberts8668/coinkeeper-forever/releases) and extract it so you have
-`World of Warcraft\_forever_\Interface\AddOns\Coinkeeper\Coinkeeper.toc`. Then restart the game.
+`World of Warcraft\_forever_\Interface\AddOns\CoinkeeperForever\CoinkeeperForever.toc`. Then restart the game.
 The same files work in `_classic_era_`, `_classic_` and `_retail_`.
 
-For development, clone this repo and junction it in as `AddOns\Coinkeeper`.
+For development, clone this repo and junction it in as `AddOns\CoinkeeperForever`.
 
 If the game lists it as "out of date", run `/dump select(4, GetBuildInfo())` in game and add that number
-to the `## Interface:` line of `Coinkeeper.toc`.
+to the `## Interface:` line of `CoinkeeperForever.toc`.
 
 ## Releasing
 Add the new version to `CHANGELOG.md`, then push a tag like `v1.0.1`. The GitHub Action
@@ -42,7 +42,7 @@ creates a GitHub release and uploads to CurseForge (needs the `CF_API_KEY` repo 
 | `/ck status`, `/ck new`, `/ck reset` | Print session, start a new session, delete this character's history |
 
 ## Files
-- `Coinkeeper.toc`: addon manifest
+- `CoinkeeperForever.toc`: addon manifest
 - `Util.lua`: money/time formatting, categories
 - `Core.lua`: saved data, sessions, working out where money came from, loot value, zones, wealth, goals, alerts
 - `Display.lua`: session box and shared tooltip
