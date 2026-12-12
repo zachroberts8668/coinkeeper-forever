@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="72%">
+      <stop offset="0" stop-color="#2f5a4a"/>
+      <stop offset="0.6" stop-color="#16302a"/>
+      <stop offset="1" stop-color="#08130f"/>
+    </radialGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0b8"/>
+      <stop offset="0.3" stop-color="#d4a035"/>
+      <stop offset="0.55" stop-color="#7a4f12"/>
+      <stop offset="0.8" stop-color="#e6bb55"/>
+      <stop offset="1" stop-color="#6b430e"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7a4f12"/>
+      <stop offset="0.35" stop-color="#e8b84e"/>
+      <stop offset="0.6" stop-color="#b9862a"/>
+      <stop offset="1" stop-color="#5e3b0b"/>
+    </linearGradient>
+    <radialGradient id="face" cx="40%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#fff3c2"/>
+      <stop offset="0.45" stop-color="#f0c75a"/>
+      <stop offset="1" stop-color="#a8721c"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd27a" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#ffd27a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arrow" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f9e5a"/>
+      <stop offset="1" stop-color="#8ef0a8"/>
+    </linearGradient>
+    <clipPath id="inner"><rect x="30" y="30" width="452" height="452" rx="26"/></clipPath>
+    <!-- one coin in a stack: ellipse rim + side band -->
+    <g id="coin">
+      <path d="M-70,0 v18 a70,22 0 0 0 140,0 v-18 z" fill="url(#edge)" stroke="#2a1a05" stroke-width="4"/>
+      <ellipse cx="0" cy="0" rx="70" ry="22" fill="url(#face)" stroke="#2a1a05" stroke-width="4"/>
+    </g>
+  </defs>
+
+  <rect width="512" height="512" rx="40" fill="#08130f"/>
+  <g clip-path="url(#inner)">
+    <rect width="512" height="512" fill="url(#bg)"/>
+    <g fill="#fdf3cf" opacity="0.8">
+      <circle cx="80" cy="90" r="2.5"/><circle cx="430" cy="300" r="2"/><circle cx="70" cy="300" r="2"/>
+      <circle cx="150" cy="60" r="1.8"/><circle cx="110" cy="200" r="2"/>
+    </g>
+    <circle cx="256" cy="300" r="190" fill="url(#glow)"/>
+
+    <!-- left stack (short) -->
+    <g transform="translate(128 0)">
+      <use href="#coin" y="420"/><use href="#coin" y="396"/><use href="#coin" y="372"/>
+    </g>
+    <!-- middle stack -->
+    <g transform="translate(256 0)">
+      <use href="#coin" y="440"/><use href="#coin" y="416"/><use href="#coin" y="392"/>
+      <use href="#coin" y="368"/><use href="#coin" y="344"/><use href="#coin" y="320"/>
+    </g>
+    <!-- right stack (tall) -->
+    <g transform="translate(384 0)">
+      <use href="#coin" y="420"/><use href="#coin" y="396"/><use href="#coin" y="372"/>
+      <use href="#coin" y="348"/><use href="#coin" y="324"/><use href="#coin" y="300"/>
+      <use href="#coin" y="276"/><use href="#coin" y="252"/><use href="#coin" y="228"/>
+    </g>
+
+    <!-- rising trend arrow -->
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="90,300 200,210 280,250 400,110" fill="none" stroke="#08130f" stroke-width="34"/>
+      <polyline points="90,300 200,210 280,250 400,110" fill="none" stroke="url(#arrow)" stroke-width="20"/>
+      <path d="M352,96 L424,84 L414,156 Z" fill="#8ef0a8" stroke="#08130f" stroke-width="8"/>
+    </g>
+  </g>
+
+  <!-- gilded frame -->
+  <rect x="21" y="21" width="470" height="470" rx="32" fill="none" stroke="url(#frame)" stroke-width="20"/>
+  <rect x="31" y="31" width="450" height="450" rx="24" fill="none" stroke="#2a1a05" stroke-width="3"/>
+  <rect x="11" y="11" width="490" height="490" rx="40" fill="none" stroke="#2a1a05" stroke-width="3"/>
+  <g fill="url(#frame)" stroke="#2a1a05" stroke-width="3">
+    <circle cx="31" cy="31" r="14"/><circle cx="481" cy="31" r="14"/>
+    <circle cx="31" cy="481" r="14"/><circle cx="481" cy="481" r="14"/>
+  </g>
+</svg>

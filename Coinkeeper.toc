@@ -1,0 +1,15 @@
+## Interface: 16001, 11509, 120107, 50504
+## Title: |cffffd700Coin|rkeeper
+## Notes: Tracks gold per login session: where it came from, where it went, best zones, goals and charts.
+## Author: Zachr
+## Version: @project-version@
+## SavedVariables: CoinkeeperDB
+## Category: Economy
+## IconTexture: Interface\Icons\INV_Misc_Coin_01
+
+Util.lua
+Core.lua
+Display.lua
+Chart.lua
+Minimap.lua
+Options.lua

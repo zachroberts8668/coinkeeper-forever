@@ -1,0 +1,13 @@
+package-as: Coinkeeper
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+ignore:
+  - README.md
+  - .github
+  - .gitignore
+  - .pkgmeta
+  - media
+  - "*.zip"
