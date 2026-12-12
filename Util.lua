@@ -79,7 +79,7 @@ function ns.ParseMoney(str)
 end
 
 function ns.Print(msg)
-  print("|cffffd700Coinkeeper|r: " .. msg)
+  print("|cffffd700Coinkeeper Forever|r: " .. msg)
 end
 
 -- Where money comes from / goes to.

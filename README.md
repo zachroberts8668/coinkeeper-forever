@@ -1,12 +1,12 @@
-# Coinkeeper
+# Coinkeeper Forever
 
 A World of Warcraft addon that tracks your gold per login session: where it came from, where it went, which zones pay best, and how close you are to your goal.
 
-<img src="media/logo.png" width="128" align="right" alt="Coinkeeper logo">
+<img src="media/logo.png" width="128" align="right" alt="Coinkeeper Forever logo">
 
 ## Install
 Install from CurseForge, or download the zip from
-[Releases](https://github.com/zachroberts8668/coinkeeper/releases) and extract it so you have
+[Releases](https://github.com/zachroberts8668/coinkeeper-forever/releases) and extract it so you have
 `World of Warcraft\_forever_\Interface\AddOns\Coinkeeper\Coinkeeper.toc`. Then restart the game.
 The same files work in `_classic_era_`, `_classic_` and `_retail_`.
 

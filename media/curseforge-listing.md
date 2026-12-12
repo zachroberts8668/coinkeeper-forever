@@ -1,21 +1,21 @@
-# CurseForge listing for Coinkeeper
+# CurseForge listing for Coinkeeper Forever
 
 Paste these fields into the "Create project" form on CurseForge.
 
 | Field | Value |
 |---|---|
 | Game | World of Warcraft |
-| Project name | Coinkeeper |
+| Project name | Coinkeeper Forever |
 | Summary (one line) | Tracks gold per session: where it came from, where it went, gold per hour, best zones, goals and charts. |
 | Main category | Auction & Economy |
 | Extra categories | Data Broker, Minimap |
 | License | MIT License |
 | Logo | `media/logo.png` (512×512) |
-| Source / Issues | https://github.com/zachroberts8668/coinkeeper |
+| Source / Issues | https://github.com/zachroberts8668/coinkeeper-forever |
 
 ## Description
 
-**Coinkeeper** shows how much gold you make each time you play, and where it comes from.
+**Coinkeeper Forever** shows how much gold you make each time you play, and where it comes from.
 
 Log in and a small session box starts counting: net gold this session, gold per hour, time played and the value of what you looted. Open `/ck` for charts of every session, day or week, and see which activities and zones really pay.
 
@@ -40,4 +40,4 @@ Log in and a small session box starts counting: net gold this session, gold per 
 ### Game versions
 Works on **WoW Forever**, Classic Era, Classic and Retail.
 
-Found a bug or have an idea? Open an issue on [GitHub](https://github.com/zachroberts8668/coinkeeper/issues).
+Found a bug or have an idea? Open an issue on [GitHub](https://github.com/zachroberts8668/coinkeeper-forever/issues).

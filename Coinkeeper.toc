@@ -1,10 +1,12 @@
 ## Interface: 16001, 11509, 120107, 50504
-## Title: |cffffd700Coin|rkeeper
+## Title: |cffffd700Coinkeeper|r Forever
 ## Notes: Tracks gold per login session: where it came from, where it went, best zones, goals and charts.
 ## Author: Zachr
 ## Version: @project-version@
 ## SavedVariables: CoinkeeperDB
 ## Category: Economy
+## X-Curse-Project-ID: 1868838
+## X-Website: https://github.com/zachroberts8668/coinkeeper-forever
 ## IconTexture: Interface\Icons\INV_Misc_Coin_01
 
 Util.lua

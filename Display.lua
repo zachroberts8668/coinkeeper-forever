@@ -10,7 +10,7 @@ function ns.FillTooltip(tt)
   if not s then return end
   local net = s.lastMoney - s.startMoney
   local dur = time() - s.start
-  tt:AddLine("|cffffd700Coin|rkeeper")
+  tt:AddLine("|cffffd700Coinkeeper|r Forever")
   tt:AddDoubleLine("Session length", ns.Duration(dur), 1, 1, 1, 1, 1, 1)
   tt:AddDoubleLine("Earned", ns.Coins(s.earned), 1, 1, 1)
   tt:AddDoubleLine("Spent", ns.Coins(s.spent), 1, 1, 1)

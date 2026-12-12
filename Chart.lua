@@ -529,7 +529,7 @@ local function Create()
 
   local title = f:CreateFontString(nil, "OVERLAY", "GameFontNormalLarge")
   title:SetPoint("TOP", 0, -18)
-  title:SetText("|cffffd700Coin|rkeeper")
+  title:SetText("|cffffd700Coinkeeper|r Forever")
   local close = CreateFrame("Button", nil, f, "UIPanelCloseButton")
   close:SetPoint("TOPRIGHT", -6, -6)
 

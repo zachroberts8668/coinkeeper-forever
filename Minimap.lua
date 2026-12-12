@@ -68,7 +68,7 @@ ns.OnReady(function()
 
   local LDB = LibStub and LibStub("LibDataBroker-1.1", true)
   if LDB then
-    ldb = LDB:NewDataObject("Coinkeeper", {
+    ldb = LDB:NewDataObject("Coinkeeper Forever", {
       type = "data source",
       text = "",
       icon = ns.ICON,

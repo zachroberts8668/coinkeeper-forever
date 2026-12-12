@@ -1,4 +1,4 @@
-# Coinkeeper
+# Coinkeeper Forever
 
 ## v1.0.0
 

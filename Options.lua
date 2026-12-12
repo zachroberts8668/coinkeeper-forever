@@ -4,7 +4,7 @@ local ADDON, ns = ...
 local format = string.format
 
 StaticPopupDialogs["COINKEEPER_RESET"] = {
-  text = "Delete all Coinkeeper history for %s?",
+  text = "Delete all Coinkeeper Forever history for %s?",
   button1 = YES, button2 = NO,
   OnAccept = function()
     ns.ResetCharacter()
@@ -17,13 +17,13 @@ StaticPopupDialogs["COINKEEPER_RESET"] = {
 -- Settings panel
 ---------------------------------------------------------------------------
 local panel = CreateFrame("Frame")
-panel.name = "Coinkeeper"
+panel.name = "Coinkeeper Forever"
 local refreshers = {}
 local y = -56
 
 local title = panel:CreateFontString(nil, "ARTWORK", "GameFontNormalLarge")
 title:SetPoint("TOPLEFT", 16, -16)
-title:SetText("|cffffd700Coin|rkeeper")
+title:SetText("|cffffd700Coinkeeper|r Forever")
 local subtitle = panel:CreateFontString(nil, "ARTWORK", "GameFontHighlightSmall")
 subtitle:SetPoint("TOPLEFT", title, "BOTTOMLEFT", 0, -6)
 subtitle:SetText("Gold tracking per login session. Type /ck help for commands.")
@@ -134,7 +134,7 @@ end)
 
 local category
 if Settings and Settings.RegisterCanvasLayoutCategory then
-  category = Settings.RegisterCanvasLayoutCategory(panel, "Coinkeeper")
+  category = Settings.RegisterCanvasLayoutCategory(panel, "Coinkeeper Forever")
   Settings.RegisterAddOnCategory(category)
 elseif InterfaceOptions_AddCategory then
   InterfaceOptions_AddCategory(panel)
